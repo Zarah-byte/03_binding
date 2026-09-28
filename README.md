@@ -39,20 +39,9 @@ They helped improve accessibility and make my image captions properly associated
 
 ## Typography Licenses
 
-- Aktiv Grotesk Cd
-https://fonts.adobe.com/fonts/aktiv-grotesk-condensed#licensing-section
-
-- Helvetica
-https://fonts.adobe.com/fonts/helvetica#licensing-section
-
-- Krub
-https://fonts.google.com/specimen/Krub/license
-
-Copyright 2018 The Krub Project Authors
-
-Licensed under the SIL Open Font License 1.1
-
-License info: https://openfontlicense.org
+- DM Mono (headings) and DM Sans (body) — Google Fonts, SIL Open Font License 1.1
+https://fonts.google.com/specimen/DM+Mono/license
+https://fonts.google.com/specimen/DM+Sans/license
 
 ## Special Thanks
 

@@ -2,59 +2,55 @@
 <html lang="en">
 
 <head>
-	<title>Binding - Mismatch</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-
+	<meta charset="utf-8">
+	<title>Mismatch: How Inclusion Shapes Design — Access by Design</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
 	<style>
 		@import '../reset.css' layer(reset);
 		@import '../common.css' layer(common);
-		@import 'style.css' layer(page);
+		@import '../reading.css' layer(page);
 	</style>
-
-	<link rel="stylesheet" href="https://use.typekit.net/fdv3nhh.css">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="https://use.typekit.net/fdv3nhh.css">
-	<link rel="stylesheet" href="https://use.typekit.net/fdv3nhh.css">
 </head>
 
-<body>
-	<nav class="main-nav">
-		<span><a href="../index.html">home</a></span>
-		<span class="selected"><a href="../reading-1/">Mismatch</a></span>
-		<span><a href="../reading-2/">Neutral</a></span>
-		<span><a href="../reading-3/">Horrors</a></span>
+<body style="--accent: var(--mismatch); --accent-vivid: var(--mismatch-vivid); --rotate: 0deg">
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<nav class="site-nav" aria-label="Main">
+		<ul>
+			<li><a class="nav--home" href="../" aria-label="Home"><svg viewBox="24 20 128 156" aria-hidden="true" fill="currentColor"><path d="M64 176C52.9333 176 43.5 172.1 35.7 164.3C27.9 156.5 24 147.067 24 136C24 124.933 27.9 115.5 35.7 107.7C43.5 99.9 52.9333 96 64 96V112C57.3333 112 51.6667 114.333 47 119C42.3333 123.667 40 129.333 40 136C40 142.667 42.3333 148.333 47 153C51.6667 157.667 57.3333 160 64 160C70.6667 160 76.3333 157.667 81 153C85.6667 148.333 88 142.667 88 136H104C104 147.067 100.1 156.5 92.3 164.3C84.5 172.1 75.0667 176 64 176ZM136 168V128H88C82.1333 128 77.6 125.5 74.4 120.5C71.2 115.5 70.8 110.267 73.2 104.8L88 72H69.8L65 84.4L49.6 80L55.2 65.6C56.4 62.5333 58.3667 60.1667 61.1 58.5C63.8333 56.8333 66.8 56 70 56H111.6C117.6 56 122.167 58.4333 125.3 63.3C128.433 68.1667 128.8 73.3333 126.4 78.8L113.2 108H136C140.4 108 144.167 109.567 147.3 112.7C150.433 115.833 152 119.6 152 124V168H136ZM128 52C123.6 52 119.833 50.4333 116.7 47.3C113.567 44.1667 112 40.4 112 36C112 31.6 113.567 27.8333 116.7 24.7C119.833 21.5667 123.6 20 128 20C132.4 20 136.167 21.5667 139.3 24.7C142.433 27.8333 144 31.6 144 36C144 40.4 142.433 44.1667 139.3 47.3C136.167 50.4333 132.4 52 128 52Z"/></svg></a></li>
+			<li><a class="nav--mismatch" href="../reading-1/" aria-current="page">Mismatch</a></li>
+			<li><a class="nav--neutral" href="../reading-2/">Neutral</a></li>
+			<li><a class="nav--horror" href="../reading-3/">Horror</a></li>
+		</ul>
 	</nav>
 
-	<main>
-		<section class="hero-section">
-			<figure>
-				<img src="../media/binding-image.jpg"
-					alt="Four illustrated hands in pink, yellow, blue, and purple stretch a red string between them, creating a heart shape in the center">
-			</figure>
-		<section class="header">
-			<p class="center-text"><time datetime="2018-09-21">September 21, 2018</time></p>
-			<h1>Mismatch: How <span class="light-text">Inclusion</span> Shapes Design</h1>
-				<p class="author">By Kat Holmes</p>
-			</section>
-		</section>
+	<main id="main" class="reading">
+		<header class="reading-hero">
+			<h1 class="display"><span class="hl">Mismatch</span>: How Inclusion Shapes Design</h1>
+			<p class="meta">Kat Holmes<br><time datetime="2018-09-21">September 21, 2018</time></p>
+		</header>
 
-		<div class="two-column">
-		<nav class="toc-container">
-			<h3 id="toc-heading" class="toc-title">ON THIS PAGE</h3>
+		<figure class="hero-figure">
+			<img width="953" height="953" src="../media/binding-image.jpg" alt="Four illustrated hands in pink, yellow, blue, and purple stretch a red string between them, creating a heart shape in the center">
+		</figure>
 
+		<nav class="toc-container" aria-labelledby="toc-heading">
+			<h2 id="toc-heading" class="toc-title display">Table of Contents</h2>
 			<ol class="toc-list">
 				<li><a href="#introduction">Introduction</a></li>
-				<li><a href="#exclusion-1">Why Did You Build A Wall Of Exclusion?</a></li>
-				<li><a href="#exclusion-2">What happens when designers make assumptions?</a></li>
-				<li><a href="#exclusion-3">How does a designer make something inclusive?</a></li>
-				<li><a href="#exclusion-4">What’s the role of gaming in your life?</a></li>
-				<li><a href="#exclusion-5">How is gaming shifting from exclusion to inclusion?</a></li>
+				<li><a href="#exclusion-1">Why Did You Build a Wall of Exclusion?</a></li>
+				<li><a href="#exclusion-2">What Happens When Designers Make Assumptions?</a></li>
+				<li><a href="#exclusion-3">How Does a Designer Make Something Inclusive?</a></li>
+				<li><a href="#exclusion-4">What’s the Role of Gaming in Your Life?</a></li>
+				<li><a href="#exclusion-5">How Is Gaming Shifting From Exclusion to Inclusion?</a></li>
 			</ol>
 		</nav>
-<!-- change-->
-		<article class="content">
+
+		<div class="reading-body">
+			<article class="content">
 			<section id="introduction">
 				<p><a href="https://www.jrp3.com/index.php">John R. Porter</a>’s bedroom would make any die-hard gamer feel
 				right at home. Among the personal computers, beyond the Run Lola Run movie poster, across from a MakerBot
@@ -66,9 +62,9 @@
 				of controller to play the legendary game <a href="https://en.wikipedia.org/wiki/Pong">Pong</a>. Next in line
 				is the 1985 iconic block-shaped <a
 					href="https://nintendo.fandom.com/wiki/Nintendo_Entertainment_System_controller">Nintendo Entertainment
-					System controller</a> controller with two buttons and a T-shaped directional pad thatplayers used to
-				maneuver through Super Mario Bros., one of the most popular video games of all time.Symbiotically, video
-				games and their controllers grew more complex in the 1990s as home video games grew inpopularity. Porter’s
+					System controller</a> with two buttons and a T-shaped directional pad that players used to
+				maneuver through Super Mario Bros., one of the most popular video games of all time. Symbiotically, video
+				games and their controllers grew more complex in the 1990s as home video games grew in popularity. Porter’s
 				pegboard features the contoured dual grips of the <a
 					href="https://en.wikipedia.org/wiki/PlayStation_controller#:~:text=The%20PlayStation%20controller%20is%20the,PlayStation%20on%203%20December%201994.">1994
 					Sony PlayStation gamepad</a> and a few hefty <a href="https://en.wikipedia.org/wiki/Xbox_controller">Microsoft
@@ -80,21 +76,20 @@
 			</section>
 			
 			<section>
-				<h2 id="exclusion-1-title">Why did you build a Wall of Exclusion?</h2>
-				<span id="exclusion-1"></span>
+				<h2 id="exclusion-1">Why Did You Build a Wall of Exclusion?</h2>
 			
 				<p>
 					I keep these here to remind me of all the assumptions that we, as designers, make about people. The
 					design of these products clearly signals that gaming is for some people, and not for others. A game
 					controller says, <em class="italics">“This is for you”</em> or <em class="italics">“This is not for
-						you.”</em> This is true for everything we design. We make assumptions about who our users are,and we
+						you.”</em> This is true for everything we design. We make assumptions about who our users are, and we
 					design for those assumptions. And if you don't fit those assumptions, then you are excluded.
 				</p>
 			</section>
 			
 			<figure class="quote">
-				<blockquote cite="https://www.amazon.com/dp/0262539489/">
-					<p>“We make assumptions about who our users are, and we design for those assumptions.”</p>
+				<blockquote cite="https://mitpress.mit.edu/9780262539487/mismatch/">
+					<p>“We make <mark>assumptions</mark> about who our <mark>users</mark> are, and we <mark>design</mark> for those assumptions.”</p>
 				</blockquote>
 				<figcaption class="quote-source">
 					<cite>John R. Porter</cite>
@@ -102,8 +97,7 @@
 			</figure>
 			
 			<section>
-				<span id="exclusion-2"></span>
-				<h2 id="exclusion-2-title">What happens when designers make assumptions about people?</h2>
+				<h2 id="exclusion-2">What Happens When Designers Make Assumptions About People?</h2>
 				<p>
 					All of these games are based on a broad assumption that you’ll be using your fingers and your hands to
 					interact. And for me, that is almost entirely moot. I have some physical mobility that I can use to move
@@ -117,8 +111,7 @@
 			</section>
 			
 			<section>
-				<span id="exclusion-3"></span>
-				<h2 id="exclusion-3-title">How does a designer make something inclusive?</h2>
+				<h2 id="exclusion-3">How Does a Designer Make Something Inclusive?</h2>
 				<p>
 					Games that only allow a user to play in one way, that have a very prescriptive notion of who a player
 					is, those tend to be the ones that are the least accessible. But games that allow more freedom and
@@ -133,26 +126,24 @@
 			</section>
 			
 			<section>
-				<span id="exclusion-4"></span>
-				<h2 id="exclusion-4-title">What’s the role of gaming in your life?</h2>
+				<h2 id="exclusion-4">What’s the Role of Gaming in Your Life?</h2>
 				<p>
 					I still remember the day that my uncle Mike came over to give me Final Fantasy VII as a 12th birthday
 					present. It was my favorite game, even though I’d never played it. I’d watched him play it, but was
 					never able to join in. I was able to play games until I lost the ability to use game controllers around
 					the age of 10. For me, gaming was becoming a spectator sport. My uncle once spent an entire afternoon
-					trying to tape little pieces of wood onto his controller to make it work for me.When the efforts were
-					unsuccessful, I told him not to worry about it.Final Fantasy just wasn’t for me. <em class="italics">“Sure it
+					trying to tape little pieces of wood onto his controller to make it work for me. When the efforts were
+					unsuccessful, I told him not to worry about it. Final Fantasy just wasn’t for me. <em class="italics">“Sure it
 						is,”</em> he reassured me as he picked up the modified controller,<em class="italics">“we just need to stop
 						this thing from getting in the way.”</em> I don’t just play.
-					I work to figure out how to play. It’s figuring out how to participate in societal moments.Which is a
+					I work to figure out how to play. It’s figuring out how to participate in societal moments. Which is a
 					burden sometimes. I think of it as a metagame that I play in all areas of my life. It’s a puzzle to be
 					solved and shared.
 				</p>
 			</section>
 			
 			<section>
-				<span id="exclusion-5"></span>
-				<h2 id="exclusion-5-title">How is gaming shifting from exclusion to inclusion?</h2>
+				<h2 id="exclusion-5">How Is Gaming Shifting From Exclusion to Inclusion?</h2>
 				<p>
 					There is a natural inclination to use yourself as a shortcut to make assumptions about the people that
 					you’re designing for. And I think that’s especially rampant in the world of game design. Historically,
@@ -164,11 +155,11 @@
 				</p>
 			
 				<figure class="quote">
-					<blockquote cite="https://www.amazon.com/dp/0262539489/">
+					<blockquote cite="https://mitpress.mit.edu/9780262539487/mismatch/">
 						<p>
-							“I don’t think it’s a coincidence that the increasing diversity amongst game designers is
-							happening concurrently with the release of more inclusive games. I think those two things go
-							together.”
+							“I don’t think it’s a coincidence that the increasing <mark>diversity</mark> amongst game designers is
+							happening concurrently with the release of more <mark>inclusive games</mark>. I think those two things go
+							<mark>together</mark>.”
 						</p>
 					</blockquote>
 					<figcaption class="quote-source">
@@ -177,25 +168,47 @@
 				</figure>
 			</section>
 		</article>
+
+				<section class="takeaway" aria-labelledby="takeaway-heading">
+					<!-- DRAFT prompts: edit into your own words -->
+					<h2 id="takeaway-heading">Take This Into Your Work</h2>
+					<ul>
+						<li>Who is your product quietly telling “this is not for you”? List the assumptions your current project makes about hands, eyes, hearing, language, or speed.</li>
+						<li>Pick one interaction and design a second way to do it — by voice, keyboard, or switch — so that no single ability is required.</li>
+						<li>People will use your work in ways you didn’t plan, like the World of Warcraft players who built crafting empires instead of fighting. Where can you leave room for that?</li>
+					</ul>
+				</section>
+
+				<nav class="reading-nav" aria-label="More readings">
+				<a class="next" href="../reading-2/" style="--card: var(--neutral)"><small>Next reading →</small><span>Neutral</span></a>
+			</nav>
 		</div>
 
-
-		<footer>
-			<p>Zarah Yaqub</p>
-			<svg xmlns="http://www.w3.org/2000/svg" width="33" height="33" viewBox="0 0 33 33" fill="none">
-				<mask id="mask0_259_32" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="33"
-					height="33">
-					<rect width="33" height="33" fill="#D9D9D9" />
-				</mask>
-				<g mask="url(#mask0_259_32)">
-					<path
-						d="M11 30.2498C9.09792 30.2498 7.47656 29.5794 6.13594 28.2388C4.79531 26.8982 4.125 25.2768 4.125 23.3748C4.125 21.4727 4.79531 19.8513 6.13594 18.5107C7.47656 17.1701 9.09792 16.4998 11 16.4998V19.2498C9.85417 19.2498 8.88021 19.6508 8.07812 20.4529C7.27604 21.255 6.875 22.2289 6.875 23.3748C6.875 24.5206 7.27604 25.4945 8.07812 26.2966C8.88021 27.0987 9.85417 27.4998 11 27.4998C12.1458 27.4998 13.1198 27.0987 13.9219 26.2966C14.724 25.4945 15.125 24.5206 15.125 23.3748H17.875C17.875 25.2768 17.2047 26.8982 15.8641 28.2388C14.5234 29.5794 12.9021 30.2498 11 30.2498ZM23.375 28.8748V21.9998H15.125C14.1167 21.9998 13.3375 21.5701 12.7875 20.7107C12.2375 19.8513 12.1688 18.9518 12.5813 18.0123L15.125 12.3748H11.9969L11.1719 14.506L8.525 13.7498L9.4875 11.2748C9.69375 10.7477 10.0318 10.3409 10.5016 10.0544C10.9714 9.76799 11.4812 9.62476 12.0312 9.62476H19.1812C20.2125 9.62476 20.9974 10.043 21.5359 10.8794C22.0745 11.7159 22.1375 12.6039 21.725 13.5435L19.4563 18.5623H23.375C24.1313 18.5623 24.7786 18.8315 25.3172 19.3701C25.8557 19.9086 26.125 20.556 26.125 21.3123V28.8748H23.375ZM22 8.93726C21.2437 8.93726 20.5964 8.66799 20.0578 8.12944C19.5193 7.5909 19.25 6.94351 19.25 6.18726C19.25 5.43101 19.5193 4.78361 20.0578 4.24507C20.5964 3.70653 21.2437 3.43726 22 3.43726C22.7563 3.43726 23.4036 3.70653 23.9422 4.24507C24.4807 4.78361 24.75 5.43101 24.75 6.18726C24.75 6.94351 24.4807 7.5909 23.9422 8.12944C23.4036 8.66799 22.7563 8.93726 22 8.93726Z"
-						fill="#1C1B1F" />
-				</g>
-			</svg>
-			<p>Binding</p>
-		</footer>
+		<a class="back-to-top display" href="#main">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 	</main>
+
+	<footer id="colophon" class="site-footer">
+		<div class="colophon">
+			<div class="colophon__text">
+				<h2 class="display">Colophon</h2>
+				<p>Designed and hand-coded with semantic HTML and mobile-first CSS. Headings are set in DM Mono; body text in DM Sans. Created in 2025 for Type &amp; Interaction at Parsons School of Design. All readings are used for educational purposes. The illustration “Give It Heart” is by Diana Stoyanova.</p>
+				<dl class="tags">
+					<div class="tag">
+						<dt>Site Dev</dt>
+						<dd>Zarah Yaqub</dd>
+					</div>
+					<div class="tag">
+						<dt>Project Info</dt>
+						<dd><a href="https://typography-interaction-2526.github.io/project/3/">Type &amp; Interaction I<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></dd>
+					</div>
+				</dl>
+			</div>
+			<figure class="colophon__art">
+				<img src="../media/binding-image.jpg" width="953" height="953" alt="" loading="lazy">
+			</figure>
+		</div>
+		<div class="wheel-row" aria-hidden="true"></div>
+	</footer>
 </body>
 
 </html>

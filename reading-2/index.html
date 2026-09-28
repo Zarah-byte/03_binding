@@ -2,60 +2,55 @@
 <html lang="en">
 
 <head>
-	<title>Binding - Neutral</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-
+	<meta charset="utf-8">
+	<title>There Is No Such Thing as Neutral Graphic Design — Access by Design</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
 	<style>
 		@import '../reset.css' layer(reset);
 		@import '../common.css' layer(common);
-		@import 'style.css' layer(page);
+		@import '../reading.css' layer(page);
 	</style>
-
-	<link rel="stylesheet" href="https://use.typekit.net/fdv3nhh.css">
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
-	<link rel="stylesheet" href="https://use.typekit.net/fdv3nhh.css">
-	<link rel="stylesheet" href="https://use.typekit.net/fdv3nhh.css">
 </head>
 
-<body>
-	<nav class="main-nav">
-		<span><a href="../index.html">home</a></span>
-		<span><a href="../reading-1/">Mismatch</a></span>
-		<span class="selected"><a href="../reading-2/">Neutral</a></span>
-		<span><a href="../reading-3/">Horrors</a></span>
+<body style="--accent: var(--neutral); --accent-vivid: var(--neutral-vivid); --rotate: 90deg">
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<nav class="site-nav" aria-label="Main">
+		<ul>
+			<li><a class="nav--home" href="../" aria-label="Home"><svg viewBox="24 20 128 156" aria-hidden="true" fill="currentColor"><path d="M64 176C52.9333 176 43.5 172.1 35.7 164.3C27.9 156.5 24 147.067 24 136C24 124.933 27.9 115.5 35.7 107.7C43.5 99.9 52.9333 96 64 96V112C57.3333 112 51.6667 114.333 47 119C42.3333 123.667 40 129.333 40 136C40 142.667 42.3333 148.333 47 153C51.6667 157.667 57.3333 160 64 160C70.6667 160 76.3333 157.667 81 153C85.6667 148.333 88 142.667 88 136H104C104 147.067 100.1 156.5 92.3 164.3C84.5 172.1 75.0667 176 64 176ZM136 168V128H88C82.1333 128 77.6 125.5 74.4 120.5C71.2 115.5 70.8 110.267 73.2 104.8L88 72H69.8L65 84.4L49.6 80L55.2 65.6C56.4 62.5333 58.3667 60.1667 61.1 58.5C63.8333 56.8333 66.8 56 70 56H111.6C117.6 56 122.167 58.4333 125.3 63.3C128.433 68.1667 128.8 73.3333 126.4 78.8L113.2 108H136C140.4 108 144.167 109.567 147.3 112.7C150.433 115.833 152 119.6 152 124V168H136ZM128 52C123.6 52 119.833 50.4333 116.7 47.3C113.567 44.1667 112 40.4 112 36C112 31.6 113.567 27.8333 116.7 24.7C119.833 21.5667 123.6 20 128 20C132.4 20 136.167 21.5667 139.3 24.7C142.433 27.8333 144 31.6 144 36C144 40.4 142.433 44.1667 139.3 47.3C136.167 50.4333 132.4 52 128 52Z"/></svg></a></li>
+			<li><a class="nav--mismatch" href="../reading-1/">Mismatch</a></li>
+			<li><a class="nav--neutral" href="../reading-2/" aria-current="page">Neutral</a></li>
+			<li><a class="nav--horror" href="../reading-3/">Horror</a></li>
+		</ul>
 	</nav>
 
-	<main>
-			<section class="hero-section">
-				<figure>
-					<img src="../media/binding-image.jpg"
-						alt="Four illustrated hands in pink, yellow, blue, and purple stretch a red string between them, creating a heart shape in the center">
-				</figure>
-			<section class="header">
-				<p class="center-text"><time datetime="2021-05-24">May 24, 2021</time></p>
-				<h1>There Is No Such Thing as <span class="light-text">Neutral</span> Graphic &nbsp;Design</h1>
-					<p class="author">By Ellen Lupton and Leslie Xia</p>
-				</section>
-			</section>
+	<main id="main" class="reading">
+		<header class="reading-hero">
+			<h1 class="display">There Is No Such Thing as <span class="hl">Neutral</span> Graphic Design</h1>
+			<p class="meta">Ellen Lupton and Leslie Xia<br><time datetime="2021-05-24">May 24, 2021</time></p>
+		</header>
 
+		<figure class="hero-figure">
+			<img width="953" height="953" src="../media/binding-image.jpg" alt="Four illustrated hands in pink, yellow, blue, and purple stretch a red string between them, creating a heart shape in the center">
+		</figure>
 
-			<div class="two-column">
-				<nav class="toc-container">
-					<h3 class="toc-title">ON THIS PAGE</h3>
+		<nav class="toc-container" aria-labelledby="toc-heading">
+			<h2 id="toc-heading" class="toc-title display">Table of Contents</h2>
+			<ol class="toc-list">
+				<li><a href="#introduction">Defining “Normal”</a></li>
+				<li><a href="#architecture-norms">The Architecture of Everyday Norms</a></li>
+				<li><a href="#mythical-norm">Audre Lorde and the Mythical Norm</a></li>
+				<li><a href="#disappearing-privilege">The Disappearing Act of Privilege</a></li>
+				<li><a href="#queering-space">Queering Space and Orientation</a></li>
+				<li><a href="#design-transformative">Design Is Normative and Transformative</a></li>
+			</ol>
+		</nav>
 
-					<ol class="toc-list">
-						<li><a href="#introduction">Defining “Normal”</a></li>
-						<li><a href="#architecture-norms">The Architecture of Everyday Norms</a></li>
-						<li><a href="#mythical-norm">Audre Lorde and the Mythical Norm</a></li>
-						<li><a href="#disappearing-privilege">The Disappearing Act of Privilege</a></li>
-						<li><a href="#queering-space">Queering Space and Orientation</a></li>
-						<li><a href="#design-transformative">Design Is Normative and Transformative</a></li>
-					</ol>
-				</nav>
-
-				<div class="content">
+		<div class="reading-body">
+			<div class="content">
 					<section id="introduction">
 						<h2>Defining “Normal”</h2>
 						<p>
@@ -76,11 +71,11 @@
 							content in anonymous, trouble-free text blocks. It’s Helvetica’s world. We just live in it.
 						</p>
 						<figure class="quote">
-							<blockquote cite="https://mitpress.mit.edu/9780262044283/">
+							<blockquote cite="https://eyeondesign.aiga.org/there-is-no-such-thing-as-neutral-graphic-design/">
 								<p>
-									“Each year, we harvest a fresh crop of sans serif typefaces claiming to deliver
+									“Each year, we harvest a <mark>fresh crop</mark> of sans serif typefaces claiming to deliver
 									content
-									in anonymous, trouble-free text blocks. It’s Helvetica’s world. We just live in it.”
+									in <mark>anonymous</mark>, trouble-free text blocks. It’s <mark>Helvetica’s world</mark>. We just live in it.”
 								</p>
 							</blockquote>
 							<figcaption class="quote-source">
@@ -130,11 +125,11 @@
 							and oppression.
 						</p>
 						<figure class="quote">
-							<blockquote>
+							<blockquote cite="https://eyeondesign.aiga.org/there-is-no-such-thing-as-neutral-graphic-design/">
 								<p>
-									“As white women ignore their built-in privilege of whiteness and define woman in
+									“As white women ignore their built-in <mark>privilege</mark> of whiteness and define woman in
 									terms
-									of their own experience alone, then women of color become ‘other,’ the outsider
+									of their own experience alone, then women of color become ‘<mark>other</mark>,’ the <mark>outsider</mark>
 									whose
 									experience and tradition is too ‘alien’ to comprehend.”
 								</p>
@@ -145,7 +140,7 @@
 						</figure>
 						<p>
 							White women are complicit in preserving the normative system, which inflicts ongoing
-							violence—physical,psychological, and economic—on Black people and people of color. Exclusion
+							violence—physical, psychological, and economic—on Black people and people of color. Exclusion
 							from the protective bubble of normativity leads to varying degrees of oppression or
 							inequality.
 							People who embody some or all aspects of the norm tend to treat their ostensibly typical
@@ -186,9 +181,9 @@
 							dangerous for caregivers of smaller stature, including many women.
 						</p>
 						<figure class="quote">
-							<blockquote>
+							<blockquote cite="https://eyeondesign.aiga.org/there-is-no-such-thing-as-neutral-graphic-design/">
 								<p>
-									“Writers and thinkers can use the tools of graphic design to study and change social
+									“Writers and thinkers can use the <mark>tools</mark> of graphic design to study and <mark>change</mark> social
 									relationships.”
 								</p>
 							</blockquote>
@@ -232,9 +227,9 @@
 							paths, and mixed ecologies push beyond the either/or structure of binary categories.
 						</p>
 						<figure class="quote">
-							<blockquote>
+							<blockquote cite="https://eyeondesign.aiga.org/there-is-no-such-thing-as-neutral-graphic-design/">
 								<p>
-									“Design is normative, but it can also be transformative.”
+									“Design is <mark>normative</mark>, but it can also be <mark>transformative</mark>.”
 								</p>
 							</blockquote>
 							<figcaption class="quote-source">
@@ -243,24 +238,48 @@
 						</figure>
 					</section>
 				</div>
-			</div>
 
-			<footer>
-				<p>Zarah Yaqub</p>
-				<svg xmlns="http://www.w3.org/2000/svg" width="33" height="33" viewBox="0 0 33 33" fill="none">
-					<mask id="mask0_259_32" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="33"
-						height="33">
-						<rect width="33" height="33" fill="#D9D9D9" />
-					</mask>
-					<g mask="url(#mask0_259_32)">
-						<path
-							d="M11 30.2498C9.09792 30.2498 7.47656 29.5794 6.13594 28.2388C4.79531 26.8982 4.125 25.2768 4.125 23.3748C4.125 21.4727 4.79531 19.8513 6.13594 18.5107C7.47656 17.1701 9.09792 16.4998 11 16.4998V19.2498C9.85417 19.2498 8.88021 19.6508 8.07812 20.4529C7.27604 21.255 6.875 22.2289 6.875 23.3748C6.875 24.5206 7.27604 25.4945 8.07812 26.2966C8.88021 27.0987 9.85417 27.4998 11 27.4998C12.1458 27.4998 13.1198 27.0987 13.9219 26.2966C14.724 25.4945 15.125 24.5206 15.125 23.3748H17.875C17.875 25.2768 17.2047 26.8982 15.8641 28.2388C14.5234 29.5794 12.9021 30.2498 11 30.2498ZM23.375 28.8748V21.9998H15.125C14.1167 21.9998 13.3375 21.5701 12.7875 20.7107C12.2375 19.8513 12.1688 18.9518 12.5813 18.0123L15.125 12.3748H11.9969L11.1719 14.506L8.525 13.7498L9.4875 11.2748C9.69375 10.7477 10.0318 10.3409 10.5016 10.0544C10.9714 9.76799 11.4812 9.62476 12.0312 9.62476H19.1812C20.2125 9.62476 20.9974 10.043 21.5359 10.8794C22.0745 11.7159 22.1375 12.6039 21.725 13.5435L19.4563 18.5623H23.375C24.1313 18.5623 24.7786 18.8315 25.3172 19.3701C25.8557 19.9086 26.125 20.556 26.125 21.3123V28.8748H23.375ZM22 8.93726C21.2437 8.93726 20.5964 8.66799 20.0578 8.12944C19.5193 7.5909 19.25 6.94351 19.25 6.18726C19.25 5.43101 19.5193 4.78361 20.0578 4.24507C20.5964 3.70653 21.2437 3.43726 22 3.43726C22.7563 3.43726 23.4036 3.70653 23.9422 4.24507C24.4807 4.78361 24.75 5.43101 24.75 6.18726C24.75 6.94351 24.4807 7.5909 23.9422 8.12944C23.4036 8.66799 22.7563 8.93726 22 8.93726Z"
-							fill="#1C1B1F" />
-					</g>
-				</svg>
-				<p>Binding</p>
-			</footer>
-		</main>
+				<section class="takeaway" aria-labelledby="takeaway-heading">
+					<!-- DRAFT prompts: edit into your own words -->
+					<h2 id="takeaway-heading">Take This Into Your Work</h2>
+					<ul>
+						<li>Describe the “default user” your last project was designed for. Who falls outside that default?</li>
+						<li>Audit the choices you treat as neutral: typefaces, stock photos, form fields for name or gender. Ask who each one centers.</li>
+						<li>Design is normative and transformative. Choose one convention in your work that you could change on purpose.</li>
+					</ul>
+				</section>
+
+				<nav class="reading-nav" aria-label="More readings">
+				<a class="prev" href="../reading-1/" style="--card: var(--mismatch)"><small>← Previous reading</small><span>Mismatch</span></a>
+<a class="next" href="../reading-3/" style="--card: var(--horror)"><small>Next reading →</small><span>Horror</span></a>
+			</nav>
+		</div>
+
+		<a class="back-to-top display" href="#main">Back to top<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+	</main>
+
+	<footer id="colophon" class="site-footer">
+		<div class="colophon">
+			<div class="colophon__text">
+				<h2 class="display">Colophon</h2>
+				<p>Designed and hand-coded with semantic HTML and mobile-first CSS. Headings are set in DM Mono; body text in DM Sans. Created in 2025 for Type &amp; Interaction at Parsons School of Design. All readings are used for educational purposes. The illustration “Give It Heart” is by Diana Stoyanova.</p>
+				<dl class="tags">
+					<div class="tag">
+						<dt>Site Dev</dt>
+						<dd>Zarah Yaqub</dd>
+					</div>
+					<div class="tag">
+						<dt>Project Info</dt>
+						<dd><a href="https://typography-interaction-2526.github.io/project/3/">Type &amp; Interaction I<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></dd>
+					</div>
+				</dl>
+			</div>
+			<figure class="colophon__art">
+				<img src="../media/binding-image.jpg" width="953" height="953" alt="" loading="lazy">
+			</figure>
+		</div>
+		<div class="wheel-row" aria-hidden="true"></div>
+	</footer>
 </body>
 
 </html>
